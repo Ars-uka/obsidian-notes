@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "80b4268dd520ea65",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e829baa180eb489",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1714b978d1efacb1",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9fea70e631a39e1e",
+    "type": "split",
+    "children": [
+      {
+        "id": "d13a8cfe9704130c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6682ca52c08ab5b5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7a2a4977c93f859c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "bd6f296dbf83b160",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0c6fac2a29733eb3",
+    "type": "split",
+    "children": [
+      {
+        "id": "1cb4635ed49b6282",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c9e16d48377204df",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Классы и объекто-ориентированное программирование/1. Процедурное и объектно-орентированное программирование.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 1. Процедурное и объектно-орентированное программирование"
+            }
+          },
+          {
+            "id": "005528f2f6b83f44",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Классы и объекто-ориентированное программирование/2. Классы.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 2. Классы"
+            }
+          },
+          {
+            "id": "7f00df73b316a966",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "7ceba6ad80ab0792",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Классы и объекто-ориентированное программирование/2. Классы.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура 2. Классы"
+            }
+          },
+          {
+            "id": "95c915ea2afef17e",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Плагин больше не активен"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "1714b978d1efacb1",
+  "lastOpenFiles": [
+    "Классы и объекто-ориентированное программирование/Видосик.md",
+    "Программирование баз данных/Добавление данных в таблицу.md",
+    "Программирование баз данных/Системы управления базами данных.md",
+    "Программирование баз данных/Обновление и удаление существующих строк.md",
+    "Классы и объекто-ориентированное программирование/1. Процедурное и объектно-орентированное программирование.md",
+    "Классы и объекто-ориентированное программирование/2. Классы.md",
+    "Классы и объекто-ориентированное программирование/3. Работа с экземплярами.md",
+    "Программирование графического пользовательского интерфейса/1. Графические интерфейсы пользователя.md",
+    "Наследование/1.Введение в наследование.md",
+    "Программирование баз данных/Запрос данных с помощью инструкции SQL SELECT.md",
+    "Программирование баз данных/Создание и удаление таблиц.md",
+    "Без названия 3.md",
+    "Программирование баз данных",
+    "Наследование/Полиморфизм.md",
+    "Программирование графического пользовательского интерфейса",
+    "While True.md",
+    "Наследование",
+    "Словари и множества/1. Словари.md",
+    "Подробнее о строковых данных/Проверка, поиск и манипуляция строковыми данными.md",
+    "Подробнее о строковых данных/Базовые строковые операции.md",
+    "Словари и множества/3. Сериализация объектов.md",
+    "Словари и множества/2. Множества.md",
+    "Без названия.canvas",
+    "2025-02-17.md"
+  ]
+}
